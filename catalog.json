@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "AI Skills Catalog",
   "description": "Index of all curated AI agent skills available in this repository.",
-  "skills_count": 9,
+  "skills_count": 10,
   "skills": [
     {
       "name": "ai-project-guides",
@@ -61,6 +61,16 @@
       "description": "Tahap 3 pipeline video (produksi). Membuat video dengan Remotion (React + TypeScript) dari scenes.json atau storyboard - menulis komponen scene, animasi spring/interpolate, transisi, teks, audio, lalu menjelaskan cara preview dan render ke MP4. Gunakan skill ini setiap kali user menyebut Remotion, ingin video dari kode React, motion graphics, kinetic typography, video otomatis/massal dari data, explainer animasi, atau minta \"buatkan videonya\" setelah ada storyboard. Jalankan setelah video-storyboard; jika belum ada storyboard, minta atau buat dulu secara ringkas.",
       "has_references": true,
       "has_scripts": false,
+      "has_examples": false,
+      "has_assets": false
+    },
+    {
+      "name": "security-audit",
+      "directory": "security-audit",
+      "path": "skills/security-audit",
+      "description": "Audit keamanan (cyber security review) untuk sebuah projek/codebase: mencari celah, bug, glitch, kesalahan logika, kebocoran secret, abuse, dan misconfiguration dari sudut pandang security defender/pentester, lalu menyusun laporan berprioritas dengan perbaikan siap pakai. Gunakan setiap kali user meminta cek keamanan, security review, code audit, vulnerability assessment, threat modeling, review PR dari sisi keamanan, pre-deploy check, \"cari celah/bug/glitch\", \"apakah projek ini aman\", \"aman di-push ke GitHub tidak\", atau menanyakan keamanan Firebase rules, API key, webhook/pembayaran, upload file, login, chat terenkripsi, data siswa/anak, aplikasi berbasis LLM/AI, atau hosting. Mencakup web (Laravel/PHP, React/Node), Android (Kotlin/Compose), Firebase, cPanel, VPS/aaPanel, Cloud Run/Docker. Hanya untuk projek milik user atau yang sudah diizinkan untuk diuji.",
+      "has_references": true,
+      "has_scripts": true,
       "has_examples": false,
       "has_assets": false
     },
