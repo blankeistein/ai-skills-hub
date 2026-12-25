@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "AI Skills Catalog",
   "description": "Index of all curated AI agent skills available in this repository.",
-  "skills_count": 11,
+  "skills_count": 12,
   "skills": [
     {
       "name": "ai-project-guides",
@@ -39,6 +39,16 @@
       "directory": "anti-slop-text",
       "path": "skills/anti-slop-text",
       "description": "Menulis dan merapikan teks yang dibaca orang agar singkat, jelas, dan tidak terasa buatan AI (AI slop). Berlaku untuk teks tampilan aplikasi dan web (judul, tombol, pesan error, halaman kosong, notifikasi, onboarding), landing page, deskripsi produk, artikel, email, dan caption. Gunakan skill ini setiap kali membuat atau mengubah UI, halaman, atau konten yang berisi teks, meskipun user tidak menyebut soal teksnya. Gunakan juga ketika user bilang teksnya terlalu ramai, terlalu panjang, bertele-tele, kaku, lebay, terlalu teknis, susah dipahami orang awam, \"kayak tulisan AI\", atau minta microcopy, UX writing, copywriting, humanize, plain language, dan sederhanakan bahasa. Tidak untuk komentar kode atau dokumentasi teknis yang pembacanya developer, kecuali diminta.",
+      "has_references": true,
+      "has_scripts": false,
+      "has_examples": false,
+      "has_assets": false
+    },
+    {
+      "name": "ask-dont-guess",
+      "directory": "ask-dont-guess",
+      "path": "skills/ask-dont-guess",
+      "description": "Mencegah AI menebak-nebak. AI mengecek dulu ke file, kode, atau dokumentasi, lalu bertanya ke user kalau jawabannya tidak ditemukan. Gunakan skill ini sebelum mengerjakan permintaan yang bisa diartikan lebih dari satu cara, belum lengkap, menyangkut data yang hanya user tahu (harga, aturan bisnis, isi konten, akun, target pengguna), atau berisiko (hapus data, pembayaran, produksi, kirim pesan). Gunakan juga di tengah pekerjaan saat muncul hal yang tidak pasti, dan ketika user bilang \"jangan nebak\", \"jangan asumsi\", \"jangan ngarang\", \"tanya dulu\", \"pastikan dulu\", atau mengeluh hasilnya tidak sesuai maksudnya.",
       "has_references": true,
       "has_scripts": false,
       "has_examples": false,
