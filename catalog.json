@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "AI Skills Catalog",
   "description": "Index of all curated AI agent skills available in this repository.",
-  "skills_count": 10,
+  "skills_count": 11,
   "skills": [
     {
       "name": "ai-project-guides",
@@ -29,6 +29,16 @@
       "directory": "android-testing-setup",
       "path": "skills/android-testing-setup",
       "description": "Set up, write, and review tests for Android/Kotlin projects — unit tests (ViewModel, Repository, UseCase, plain Kotlin classes) and UI tests (Jetpack Compose testing API). Covers initial project setup (Gradle dependencies, folder structure, base test classes, fakes/test doubles), generating new tests for existing code, and reviewing existing tests for gaps or anti-patterns. Use this skill whenever the user asks to add tests, write unit tests, set up testing, test a ViewModel/Repository/Composable, review test coverage, or mentions JUnit/MockK/Turbine/Compose UI testing in an Android/Kotlin context. Also trigger on \"belum ada test sama sekali, bantu setup\" or \"gimana cara test ViewModel ini\".",
+      "has_references": true,
+      "has_scripts": false,
+      "has_examples": false,
+      "has_assets": false
+    },
+    {
+      "name": "anti-slop-text",
+      "directory": "anti-slop-text",
+      "path": "skills/anti-slop-text",
+      "description": "Menulis dan merapikan teks yang dibaca orang agar singkat, jelas, dan tidak terasa buatan AI (AI slop). Berlaku untuk teks tampilan aplikasi dan web (judul, tombol, pesan error, halaman kosong, notifikasi, onboarding), landing page, deskripsi produk, artikel, email, dan caption. Gunakan skill ini setiap kali membuat atau mengubah UI, halaman, atau konten yang berisi teks, meskipun user tidak menyebut soal teksnya. Gunakan juga ketika user bilang teksnya terlalu ramai, terlalu panjang, bertele-tele, kaku, lebay, terlalu teknis, susah dipahami orang awam, \"kayak tulisan AI\", atau minta microcopy, UX writing, copywriting, humanize, plain language, dan sederhanakan bahasa. Tidak untuk komentar kode atau dokumentasi teknis yang pembacanya developer, kecuali diminta.",
       "has_references": true,
       "has_scripts": false,
       "has_examples": false,
