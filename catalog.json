@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "AI Skills Catalog",
   "description": "Index of all curated AI agent skills available in this repository.",
-  "skills_count": 12,
+  "skills_count": 13,
   "skills": [
     {
       "name": "ai-project-guides",
@@ -91,6 +91,16 @@
       "description": "Audit keamanan (cyber security review) untuk sebuah projek/codebase: mencari celah, bug, glitch, kesalahan logika, kebocoran secret, abuse, dan misconfiguration dari sudut pandang security defender/pentester, lalu menyusun laporan berprioritas dengan perbaikan siap pakai. Gunakan setiap kali user meminta cek keamanan, security review, code audit, vulnerability assessment, threat modeling, review PR dari sisi keamanan, pre-deploy check, \"cari celah/bug/glitch\", \"apakah projek ini aman\", \"aman di-push ke GitHub tidak\", atau menanyakan keamanan Firebase rules, API key, webhook/pembayaran, upload file, login, chat terenkripsi, data siswa/anak, aplikasi berbasis LLM/AI, atau hosting. Mencakup web (Laravel/PHP, React/Node), Android (Kotlin/Compose), Firebase, cPanel, VPS/aaPanel, Cloud Run/Docker. Hanya untuk projek milik user atau yang sudah diizinkan untuk diuji.",
       "has_references": true,
       "has_scripts": true,
+      "has_examples": false,
+      "has_assets": false
+    },
+    {
+      "name": "tiktok-affiliate",
+      "directory": "tiktok-affiliate",
+      "path": "skills/tiktok-affiliate",
+      "description": "Membantu affiliator TikTok Shop di Indonesia memilih produk, membuat konten jualan, dan mengevaluasi hasilnya, khusus untuk video tanpa wajah dan video yang memakai AI. Gunakan skill ini ketika user menyebut affiliate TikTok, TikTok Shop, keranjang kuning, komisi, etalase, sampel gratis, racun TikTok, atau meminta ide produk untuk dipromosikan, hook, naskah, caption, prompt video AI untuk jualan, dan analisis kenapa video ramai tapi tidak ada yang beli. Gunakan juga untuk memeriksa apakah video jualan berisiko melanggar aturan TikTok Shop. Tidak untuk penjual yang mencari affiliator, live streaming, atau iklan berbayar.",
+      "has_references": true,
+      "has_scripts": false,
       "has_examples": false,
       "has_assets": false
     },

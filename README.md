@@ -19,6 +19,7 @@ Setiap skill dirancang mengikuti prinsip **Progressive Disclosure**, sehingga AI
 | **`project-docs`** | `Documentation` / `Engineering` | Pembuatan dokumentasi teknis proyek software yang komprehensif dan akurat (README, arsitektur, data model, API reference, deployment, setup) berbasis analisis langsung pada codebase. | [`skills/project-docs`](./skills/project-docs/SKILL.md) |
 | **`remotion-video-builder`** | `Video` / `Remotion` | Tahap 3 pipeline video (produksi): pembuatan video berbasis kode React + TypeScript dengan Remotion dari `scenes.json` atau storyboard, lengkap dengan animasi, layout, dan render MP4. | [`skills/remotion-video-builder`](./skills/remotion-video-builder/SKILL.md) |
 | **`security-audit`** | `Security` / `Audit & Pentest` | Audit keamanan komprehensif (defensif pentest & code review) untuk mendeteksi celah, bug logika, miskonfigurasi, kebocoran secret, dan abuse pada Web, Android, Firebase, dan Cloud/VPS dengan rekomendasi perbaikan konkret. | [`skills/security-audit`](./skills/security-audit/SKILL.md) |
+| **`tiktok-affiliate`** | `Marketing` / `Affiliate` | Membantu affiliator TikTok Shop memilih produk, membuat video tanpa wajah atau dengan AI, memeriksa aturan, dan membaca hasil penjualan. | [`skills/tiktok-affiliate`](./skills/tiktok-affiliate/SKILL.md) |
 | **`video-review-export`** | `Video` / `Post-Production` | Tahap 4 pipeline video (pasca-produksi): checklist review kualitas, parameter export/render per platform (TikTok, Reels, Shorts, YouTube), optimasi ukuran bitrate, dan paket publikasi. | [`skills/video-review-export`](./skills/video-review-export/SKILL.md) |
 | **`video-script-writer`** | `Video` / `Pre-Production` | Tahap 1 pipeline video (pra-produksi): penulisan ide konsep, brief penonton/tujuan, hook memikat, dan naskah/script video pendek atau explainer siap storyboard. | [`skills/video-script-writer`](./skills/video-script-writer/SKILL.md) |
 | **`video-storyboard`** | `Video` / `Pre-Production` | Tahap 2 pipeline video (pra-produksi): pemecahan naskah jadi storyboard per-scene dan struktur data `scenes.json` yang siap dieksekusi langsung di Remotion. | [`skills/video-storyboard`](./skills/video-storyboard/SKILL.md) |
@@ -99,6 +100,13 @@ Salin folder skill yang diinginkan ke direktori kustomisasi Antigravity:
 
 ### 2. Di Claude Code / Custom Coding Agents
 Salin skill ke folder konfigurasi agen atau cantumkan direktori `SKILL.md` ke dalam konteks instruksi agen Anda.
+
+### 3. Di ChatGPT, Gemini, atau AI chat lain
+1. Buat Project, Gem, atau fitur sejenis yang bisa menyimpan file.
+2. Unggah `SKILL.md` dan semua file di folder `references/` milik skill tersebut.
+3. Tulis di bagian instruksi: `Ikuti SKILL.md. Buka file referensi saat langkahnya meminta.`
+
+Kalau AI-nya tidak bisa menyimpan file, tempel isi `SKILL.md` di awal chat, lalu tempel file referensi yang dibutuhkan.
 
 ---
 
